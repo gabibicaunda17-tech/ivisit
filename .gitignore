@@ -1,0 +1,19 @@
+# Sensitive Credentials and Configs
+!CREDENTIALS.txt
+.env
+config.php
+
+# Database Dumps and Migrations (keep migrations if needed, exclude dumps)
+*.sql
+!departments_migration.sql
+!database.sql
+
+# Dependencies
+vendor/
+node_modules/
+
+# OS/IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
